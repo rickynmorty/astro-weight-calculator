@@ -1,15 +1,46 @@
 <!DOCTYPE html>
 <html>
-
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <!-- Link to Google Font -->
+   <link href='https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css' rel='stylesheet'>
+  <!-- Link to CSS file -->
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- Write your markup here  -->
+  <div class="container">
+    <h1>Astro Weight Calculator</h1> 
 
+    <!-- Weight Input -->
+    <input id="user-weight" type="text" placeholder="Weight (lbs)" />
+
+    <!-- Planet Dropdown -->
+    <select id="planets"></select>
+
+    <!-- Calculate Button -->
+    <button id="calculate-button">Calculate Weight</button>
+    
+    <!-- Output -->
+    <p id="output"></p>
+    <img id="planet-image" alt="Planet Image" style="display:none; width: 150px; margin-top:15px;">
+  
+    <!-- Remove Pluto Checkbox -->
+     <div class="options">
+      <label>
+        <input type="checkbox" id="remove-pluto"> Remove Pluto
+      </label>
+     </div>
+
+    <!-- Add Custom Planet -->
+    <div class="custom-planet">
+      <input type="text" id="custom-name" placeholder="Planet Name">
+      <input type="number" id="custom-multiplier" placeholder="Gravity Multiplier">
+      <button id="add-planet">Add Planet</button>
+    </div>
+  </div>
+
+  <!-- Link to JavaScript file -->
   <script src="main.js" charset="utf-8"></script>
 </body>
-
 </html>
